@@ -1,0 +1,5 @@
+bin/
+*.prg
+*.iq
+.vs/
+.vscode/settings.json

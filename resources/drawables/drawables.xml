@@ -1,0 +1,14 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon_1.png" dithering="none" />
+    <bitmap id="Passi" filename="passi.png" dithering="none" />
+    <bitmap id="Scale" filename="step.png" dithering="none" />
+     <bitmap id="Palla" filename="ball.png" dithering="none" />
+     <bitmap id="Corsa" filename="running.png" dithering="none" />
+     <bitmap id="Calorie" filename="calorie.png" dithering="none" />
+     <bitmap id="Strada" filename="path.png" dithering="none" />
+     <bitmap id="Calendario" filename="calendar.png" dithering="none" />
+     <bitmap id="btOn" filename="blueOff16.png" dithering="none" />
+     <bitmap id="btOff" filename="blueOn16.png" dithering="none" />          
+     
+     
+</drawables>

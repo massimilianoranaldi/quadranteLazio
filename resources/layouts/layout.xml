@@ -1,0 +1,16 @@
+<layout id="WatchFace" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+     
+
+
+
+    
+    <!-- 2. 
+    <bitmap id="Aquila" x="34" y="105" filename="aquila.png" />Aquila sopra lo sfondo -->
+    
+    <!-- 3. 
+    <bitmap id="Logo1900" x="34" y="30" filename="logo1900.png"/>Scritta 1900 -->
+
+    <bitmap id="Sfondo" x="0" y="0" filename="sfondo_lazio.png"/>
+
+    <label id="TimeLabel" x="122" y="170" font="Graphics.FONT_LARGE" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_BLUE" />
+</layout>
