@@ -1,6 +1,10 @@
 <fonts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
 
-    <font id="FontOra" filename="digital7.fnt" filter="0123456789:"/>
+    <!--<font id="FontOra" filename="digital7.fnt" filter="0123456789:"/> -->
+   <!-- <font id="FontOra" filename="team.fnt" filter="0123456789"/>-->
+    <font id="FontOra" filename="copasetic.fnt" filter="0123456789:"/>
+    <!--<font id="FontOra" filename="segment62_32.fnt" filter="0123456789:$*"/>-->
+    
 
 </fonts>
